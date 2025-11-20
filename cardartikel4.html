@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beyond Pages - Memahami Kualitas Kertas Buku</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+        background: #f5f3ef;
+        color: #2d2d2d;
+        line-height: 1.6;
+      }
+
+      /* Header */
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 60px;
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(15px);
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        border-bottom: 1px solid rgba(230, 230, 230, 0.5);
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      }
+      .logo {
+        font-size: 24px;
+        font-weight: 800;
+        color: #e67a55;
+      }
+
+      /* NAV — sesuai permintaanmu */
+      nav a {
+        margin: 0 20px;
+        text-decoration: none;
+        color: #333;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        position: relative;
+      }
+      nav a:hover {
+        color: #e67a55;
+        transform: translateY(-2px);
+      }
+      nav a::after {
+        content: "";
+        position: absolute;
+        width: 0;
+        height: 2px;
+        bottom: -5px;
+        left: 0;
+        background: #e67a55;
+        transition: width 0.3s ease;
+      }
+      nav a:hover::after {
+        width: 100%;
+      }
+
+      .US-btn {
+        padding: 12px 28px;
+        background: linear-gradient(135deg, #e67a55, #cc5d38);
+        border: none;
+        color: white;
+        border-radius: 25px;
+        cursor: pointer;
+        font-weight: 600;
+        transition: 0.3s;
+      }
+      .US-btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 6px 20px rgba(230, 122, 85, 0.4);
+      }
+
+      /* Story Card */
+      .stories {
+        padding: 80px 60px;
+        display: flex;
+        justify-content: center;
+      }
+      .story-card {
+        background: #fff;
+        padding: 40px;
+        border-radius: 25px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        max-width: 900px;
+        transition: all 0.4s ease;
+      }
+      .story-card:hover {
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+        transform: translateY(-5px);
+      }
+      .story-card h3 {
+        font-size: 2rem;
+        color: #e67a55;
+        margin-bottom: 15px;
+      }
+      .story-card .meta {
+        font-size: 0.9rem;
+        color: #888;
+        margin-bottom: 20px;
+      }
+      .story-card img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        border-radius: 20px;
+        margin-bottom: 25px;
+      }
+      .story-card h4 {
+        margin-top: 20px;
+        margin-bottom: 10px;
+        color: #cc5d38;
+        font-size: 1.2rem;
+      }
+      .story-card p {
+        margin-bottom: 15px;
+        color: #555;
+        font-size: 1rem;
+      }
+      .story-card ul {
+        margin-left: 20px;
+        margin-bottom: 20px;
+      }
+      .story-card li {
+        margin-bottom: 10px;
+      }
+
+      /* FOOTER — versi yang kamu kasih */
+      footer {
+        background: #2d2d2d;
+        color: #f5f5f5;
+        padding: 60px 20px 20px;
+        font-family: "Inter", Arial, sans-serif;
+        margin-top: 60px;
+      }
+
+      .footer-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        max-width: 1200px;
+        margin: auto;
+        gap: 30px;
+      }
+
+      .footer-about,
+      .footer-links,
+      .footer-contact {
+        flex: 1 1 250px;
+        min-width: 200px;
+      }
+
+      .footer-about h3,
+      .footer-links h4,
+      .footer-contact h4 {
+        color: #e67a55;
+        margin-bottom: 10px;
+      }
+
+      .footer-links ul {
+        list-style: none;
+      }
+
+      .footer-links ul li {
+        margin: 8px 0;
+      }
+
+      .footer-links ul li a {
+        color: #f5f5f5;
+        transition: 0.3s;
+      }
+
+      .footer-links ul li a:hover {
+        color: #e67a55;
+      }
+
+      .footer-bottom {
+        text-align: center;
+        margin-top: 30px;
+        font-size: 14px;
+        border-top: 1px solid rgba(245, 245, 245, 0.2);
+        padding-top: 15px;
+      }
+
+      .social-icons a {
+        margin-right: 10px;
+        color: #f5f5f5;
+        font-size: 20px;
+        text-decoration: none;
+      }
+
+      .social-icons a:hover {
+        color: #e67a55;
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        header {
+          flex-direction: column;
+          padding: 15px 20px;
+          gap: 10px;
+        }
+        nav a {
+          margin: 0 10px;
+          font-size: 0.9rem;
+        }
+        .stories {
+          padding: 40px 20px;
+        }
+        .story-card img {
+          height: 200px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <div class="logo"><strong>BEYOND PAGES</strong></div>
+      <nav>
+        <a href="index.html">BERANDA</a>
+        <a href="recommendation.html">REKOMENDASI</a>
+        <a href="articles.html">ARTIKEL</a>
+      </nav>
+    </header>
+
+    <section class="stories">
+      <div class="story-card">
+        <h3>
+          📜 Memahami Kualitas Kertas Buku: Bagaimana Jenis Kertas Memengaruhi
+          Pengalaman Membaca dan Daya Tahan
+        </h3>
+        <p class="meta">
+          Dipublikasikan pada 19 November 2025 oleh Admin Beyond Pages |
+          Kategori: Panduan
+        </p>
+        <img
+          src="https://images.pexels.com/photos/261909/pexels-photo-261909.jpeg"
+          alt="Kertas Buku"
+        />
+
+        <p>
+          <strong>Pahlawan Tanpa Tanda Jasa dalam Sebuah Buku</strong>
+        </p>
+        <p>
+          Ketika Anda mengambil sebuah buku, pikiran pertama Anda adalah tentang
+          alur cerita atau desain sampul. Namun, faktor halus yang sangat
+          memengaruhi pengalaman membaca dan umur buku adalah kualitas kertas.
+        </p>
+
+        <h4>I. Karakteristik Kunci yang Mendefinisikan Kualitas Kertas</h4>
+
+        <h4>1. Kebasaan (Keasaman)</h4>
+        <p>
+          Keasaman kertas memengaruhi seberapa cepat kertas akan menguning atau
+          rapuh seiring waktu.
+        </p>
+        <ul>
+          <li>
+            <strong>Kertas Bebas Asam (Acid-Free):</strong> pH Netral (~7.0),
+            sangat tahan lama, serta tidak mudah menguning dan rapuh.
+          </li>
+          <li>
+            <strong>Kertas Asam (Acidic Paper):</strong> Kertas standar,
+            cenderung menguning dan menjadi rapuh seiring berjalannya waktu.
+          </li>
+        </ul>
+
+        <h4>2. Berat dan Kepadatan (GSM)</h4>
+        <p>
+          GSM (Grams per Square Meter) menunjukkan berat dan ketebalan kertas.
+        </p>
+        <p>
+          GSM yang lebih tinggi = kertas lebih tebal dan terasa lebih mewah. GSM
+          yang lebih rendah = kertas lebih ringan, lebih murah, tetapi mudah
+          lecek.
+        </p>
+
+        <h4>3. Kecerahan dan Keputihan</h4>
+        <p>
+          Kertas putih cerah memberikan kontras tinggi untuk teks, tetapi dapat
+          menyebabkan ketegangan mata (eye strain) selama sesi membaca yang
+          panjang.
+        </p>
+
+        <h4>II. Jenis Kertas Buku yang Umum</h4>
+
+        <h4>1. Kertas Krem/Alami (Cream/Natural Paper)</h4>
+        <ul>
+          <li>Warna: Sedikit putih pudar atau krem, matte finish, 70–90 GSM</li>
+          <li>
+            Digunakan Untuk: Novel pasar massal (mass-market) dan trade
+            paperbacks
+          </li>
+          <li>Pengalaman Membaca: Nyaman di mata karena minim pantulan.</li>
+          <li>Daya Tahan: Biasanya bebas asam atau rendah asam.</li>
+        </ul>
+
+        <h4>
+          2. Kertas Berlapis (Coated Paper) (Kertas Seni Gloss atau Matte)
+        </h4>
+        <ul>
+          <li>Permukaan halus, kecerahan tinggi, 100+ GSM</li>
+          <li>
+            Digunakan Untuk: Buku masak, fotografi, buku bergambar anak-anak
+          </li>
+          <li>
+            Pengalaman Membaca: Kejelasan gambar luar biasa, namun mungkin
+            memantulkan cahaya (glare).
+          </li>
+          <li>Daya Tahan: Sangat tahan lama berkat lapisan pelindung.</li>
+        </ul>
+
+        <h4>3. Kertas Offset (Putih Standar)</h4>
+        <ul>
+          <li>Tidak dilapisi (uncoated), putih cerah</li>
+          <li>
+            Digunakan Untuk: Buku pelajaran, manual, fiksi ekonomis (budget
+            fiction)
+          </li>
+          <li>
+            Pengalaman Membaca: Teks tajam, tetapi dapat meningkatkan kelelahan
+            mata.
+          </li>
+        </ul>
+
+        <h4>4. Kertas Tipis Alkitab (Thin Bible Paper / India Paper)</h4>
+        <ul>
+          <li>Sangat tipis namun buram (opaque)</li>
+          <li>Digunakan Untuk: Alkitab, kamus, set multi-volume</li>
+          <li>
+            Pengalaman Membaca: Portabel, mungkin terjadi tembus pandang
+            (ghosting) ringan.
+          </li>
+          <li>
+            Daya Tahan: Kandungan serat yang kuat, namun harus ditangani dengan
+            hati-hati.
+          </li>
+        </ul>
+
+        <h4>III. Dampak Kualitas Kertas pada Rak Bukumu</h4>
+
+        <h4>1. Pelestarian Jangka Panjang</h4>
+        <p>
+          Kertas berkadar asam tinggi akan memburuk seiring waktu. Prioritaskan
+          edisi bebas asam untuk koleksi klasik atau non-fiksi yang berharga.
+        </p>
+
+        <h4>2. Kenyamanan Membaca</h4>
+        <p>
+          Kertas berwarna krem, yang tidak dilapisi, menyerap lebih sedikit
+          cahaya dan mengurangi ketegangan mata—ini lebih disukai untuk membaca
+          novel dalam waktu lama.
+        </p>
+
+        <h4>3. Estetika dan Sentuhan Taktil</h4>
+        <p>
+          Kertas tebal dengan GSM tinggi terasa kokoh. Kertas yang tidak
+          dilapisi memberikan pengalaman sentuhan yang memuaskan saat membalik
+          halaman.
+        </p>
+
+        <h4>Kesimpulan</h4>
+        <p>
+          Lain kali Anda menilai sebuah buku, perhatikanlah kertasnya: putih
+          cerah atau krem lembut, mengkilap atau matte, tebal atau ringan.
+          Memahami kualitas kertas memastikan pengalaman membaca yang
+          menyenangkan dan pelestarian jangka panjang.
+        </p>
+      </div>
+    </section>
+    <footer>
+      <div class="footer-container">
+        <div class="footer-about">
+          <h3>Beyond Pages</h3>
+          <p>
+            Temukan dan jelajahi dunia buku dengan rekomendasi pilihan kami.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Tautan Cepat</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="recommendation.html">Rekomendasi</a></li>
+            <li><a href="articles.html">Artikel</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Hubungi Kami</h4>
+          <p>Email: support@Beyondpages.com</p>
+          <p>Telepon: +62 812-6343-6229</p>
+          <div class="social-icons">
+            <a href="#">📘</a>
+            <a href="#">📸</a>
+            <a href="#">🐦</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Beyond Pages. Semua hak dilindungi.</p>
+      </div>
+    </footer>
+  </body>
+</html>

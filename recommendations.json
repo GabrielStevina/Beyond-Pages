@@ -1,0 +1,482 @@
+[
+  {
+    "category": "novel",
+    "genre": "Romance",
+    "title": "The Spanish Love Deception",
+    "author": "Elena Armas",
+    "year": "2021",
+    "desc": "Catalina Martín membutuhkan pacar untuk pernikahan saudara perempuannya. Aaron Blackford, rekan kerjanya yang menyebalkan, menawarkan diri untuk menemaninya sebagai pacar pura-pura.",
+    "img": "https://upload.wikimedia.org/wikipedia/en/d/d9/The_Spanish_Love_Deception.png",
+    "link": "https://id.shp.ee/vbqMScG"
+  },
+  {
+    "category": "novel",
+    "genre": "Romance",
+    "title": "It Ends With Us",
+    "author": "Colleen Hoover",
+    "year": "2016",
+    "desc": "Kisah Lily Bloom yang menemukan cinta pada diri Ryle Kincaid, namun masa lalu yang kelam mengancam kebahagiaan mereka.",
+    "img": "https://upload.wikimedia.org/wikipedia/en/e/e4/It_Ends_with_Us_%28Colleen_Hoover%29.png",
+    "link": "https://id.shp.ee/mwdZD5N"
+  },
+  {
+    "category": "novel",
+    "genre": "Romance",
+    "title": "The Love Hypothesis",
+    "author": "Ali Hazelwood",
+    "year": "2021",
+    "desc": "Seorang mahasiswa doktoral ilmu biologi, Olive Smith, pura-pura berpacaran dengan Adam Carlsen, seorang profesor yang dikenal dingin.",
+    "img": "https://upload.wikimedia.org/wikipedia/en/f/f3/The_Love_Hypothesis.jpg",
+    "link": "https://id.shp.ee/rtCstYy"
+  },
+  {
+    "category": "novel",
+    "genre": "Romance",
+    "title": "Red, White & Royal Blue",
+    "author": "Casey McQuiston",
+    "year": "2019",
+    "desc": "Putra Presiden Amerika dan seorang Pangeran Inggris yang awalnya bermusuhan harus berpura-pura berteman demi citra publik, namun kemudian hubungan itu berkembang menjadi romansa rahasia.",
+    "img": "https://upload.wikimedia.org/wikipedia/en/8/80/Red%2C_White_%26_Royal_Blue_Book_Cover.jpg",
+    "link": "https://id.shp.ee/xDkFUf1"
+  },
+  {
+    "category": "novel",
+    "genre": "Romance",
+    "title": "Me Before You",
+    "author": "Jojo Moyes",
+    "year": "2012",
+    "desc": "Louisa Clark menjadi pengasuh bagi Will Traynor, seorang bankir sukses yang lumpuh. Kisah mereka adalah tentang belajar mencintai dan menemukan kebahagiaan dalam hidup.",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/2/20/%27Me_Before_You%27.jpg",
+    "link": "https://id.shp.ee/D92VcKU"
+  },
+  {
+    "category": "novel",
+    "genre": "Romance",
+    "title": "The Notebook",
+    "author": "Nicholas Sparks",
+    "year": "1996",
+    "desc": "Kisah cinta abadi antara Noah Calhoun dan Allie Hamilton yang harus melewati perbedaan kelas sosial dan Perang Dunia II.",
+    "img": "https://upload.wikimedia.org/wikipedia/id/c/cc/Thenotebookcoverbook.jpg",
+    "link": "https://id.shp.ee/ktcsfS3"
+  },
+  {
+    "category": "novel",
+    "genre": "Romance",
+    "title": "One Day",
+    "author": "David Nicholls",
+    "year": "2009",
+    "desc": "Mengikuti kehidupan Emma Morley dan Dexter Mayhew selama 20 tahun, bertemu hanya pada satu hari yang sama: 15 Juli, setiap tahunnya.",
+    "img": "https://upload.wikimedia.org/wikipedia/en/6/6f/One_day_-_david_nicholls.jpg",
+    "link": "https://id.shp.ee/DdavW8a"
+  },
+  {
+    "category": "novel",
+    "genre": "Romance",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "year": "1813",
+    "desc": "Novel klasik tentang Elizabeth Bennet dan Mr. Darcy, kisah cinta yang harus mengatasi kesalahpahaman dan prasangka sosial.",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/1/17/PrideAndPrejudiceTitlePage.jpg",
+    "link": "https://id.shp.ee/VDntg4G"
+  },
+  {
+    "category": "novel",
+    "genre": "Fantasy",
+    "title": "A Court of Thorns and Roses",
+    "author": "Sarah J. Maas",
+    "year": "2015",
+    "desc": "Kisah Feyre, seorang pemburu yang secara tidak sengaja membunuh faerie, dan membawanya ke dunia magis Prythian yang penuh intrik dan romansa.",
+    "img": "https://images.booksense.com/images/085/797/9798885797085.jpg",
+    "link": "https://id.shp.ee/47SkA6x"
+  },
+  {
+    "category": "novel",
+    "genre": "Fantasy",
+    "title": "Bumi",
+    "author": "Tere Liye",
+    "year": "2014",
+    "desc": "Petualangan Raib, seorang gadis 15 tahun yang memiliki kemampuan menghilang, bersama teman-temannya ke berbagai dunia paralel di luar bumi.",
+    "img": "https://bukukita.com/babacms/displaybuku/95219_f.jpg",
+    "link": "https://id.shp.ee/gmk8sBo"
+  },
+  {
+    "category": "novel",
+    "genre": "Fantasy",
+    "title": "The School for Good and Evil",
+    "author": "Soman Chainani",
+    "year": "2013",
+    "desc": "Dua sahabat, Sophie dan Agatha, diculik ke sekolah legendaris tempat pahlawan dan penjahat dongeng dilatih. Namun takdir mereka terbalik.",
+    "img": "https://upload.wikimedia.org/wikipedia/en/1/1e/The_School_for_Good_and_Evil_%28book_cover%29.jpg",
+    "link": "https://id.shp.ee/NYuf6Wa"
+  },
+  {
+    "category": "novel",
+    "genre": "Fantasy",
+    "title": "Neverwhere",
+    "author": "Neil Gaiman",
+    "year": "1996",
+    "desc": "Richard Mayhew menemukan dunia London yang tersembunyi di bawah kota aslinya, dihuni oleh malaikat, pembunuh, dan monster, setelah ia menolong seorang gadis bernama Door.",
+    "img": "https://upload.wikimedia.org/wikipedia/en/4/40/NeverwhereDVD.jpg",
+    "link": "https://id.shp.ee/f2EVUTM"
+  },
+  {
+    "category": "novel",
+    "genre": "Fantasy",
+    "title": "Fantastic Beasts",
+    "author": "J.K Rowling",
+    "year": "2001",
+    "desc": "Buku teks yang digunakan Harry Potter di Hogwarts, berisi deskripsi 75 makhluk ajaib dari dunia sihir.",
+    "img": "https://upload.wikimedia.org/wikipedia/en/8/8d/Fantastic_beasts.JPG",
+    "link": "https://id.shp.ee/EZQeZpy"
+  },
+  {
+    "category": "novel",
+    "genre": "Fantasy",
+    "title": "The Song of Achilles",
+    "author": "Madeline Miller",
+    "year": "2011",
+    "desc": "Kisah epik yang diceritakan dari sudut pandang Patroclus, tentang hubungannya dengan pahlawan legendaris Yunani, Achilles, di masa Perang Troya.",
+    "img": "https://upload.wikimedia.org/wikipedia/id/7/75/Nyanyian_Achilles.jpg",
+    "link": "https://id.shp.ee/CJ1Qogg"
+  },
+  {
+    "category": "novel",
+    "genre": "Fantasy",
+    "title": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+    "author": "C. S. Lewis",
+    "year": "1950",
+    "desc": "Empat anak menemukan dunia Narnia melalui sebuah lemari pakaian dan bergabung dalam perjuangan melawan penyihir jahat, Jadis.",
+    "img": "https://upload.wikimedia.org/wikipedia/en/8/86/TheLionWitchWardrobe%281stEd%29.jpg",
+    "link": "https://id.shp.ee/Pddg4Uz"
+  },
+  {
+    "category": "novel",
+    "genre": "Fantasy",
+    "title": "Red Queen",
+    "author": "Victoria Aveyard",
+    "year": "2015",
+    "desc": "Di dunia yang terbagi antara Kaum Merah (manusia biasa) dan Kaum Perak (manusia super), Mare Barrow, seorang Merah, tiba-tiba menunjukkan kekuatan Perak dan harus bersembunyi di istana.",
+    "img": "https://upload.wikimedia.org/wikipedia/en/d/d8/Red_Queen_book_cover.jpg",
+    "link": "https://id.shp.ee/jhdmGo6"
+  },
+  {
+    "category": "novel",
+    "genre": "Comedy",
+    "title": "The Hitchhiker's Guide to the Galaxy",
+    "author": "Douglas Adams",
+    "year": "1979",
+    "desc": "Petualangan kocak Arthur Dent di antariksa setelah Bumi dihancurkan untuk membuat jalan bebas hambatan antarbintang.",
+    "img": "https://i.guim.co.uk/img/static/sys-images/Guardian/Pix/pictures/2015/6/25/1435245979235/047c9878-9845-473c-9635-5f32545746b0-1355x2040.jpeg?width=700&quality=85&auto=format&fit=max&s=606433bda33c8c27c5ebd7ba85900473",
+    "link": "https://id.shp.ee/Ah5odDv"
+  },
+  {
+    "category": "novel",
+    "genre": "Comedy",
+    "title": "Good Omens",
+    "author": "N. Gaiman & T. Pratchett",
+    "year": "1990",
+    "desc": "Seorang Malaikat dan Iblis yang berteman berusaha mencegah Armageddon karena mereka terlalu menikmati kehidupan di Bumi.",
+    "img": "https://cdn.gramedia.com/uploads/items/9786020652054_GOOD_OMENS.jpg",
+    "link": "https://id.shp.ee/LTKVAWC"
+  },
+  {
+    "category": "novel",
+    "genre": "Comedy",
+    "title": "Kambing Jantan",
+    "author": "Raditya Dika",
+    "year": "2005",
+    "desc": "Catatan harian pelajar bodoh, mengisahkan pengalaman kocak Raditya Dika saat kuliah di Adelaide, Australia.",
+    "img": "https://static.mizanstore.com/d/img/book/cover/covGA001938.jpg",
+    "link": "https://id.shp.ee/w9uwu2D"
+  },
+  {
+    "category": "novel",
+    "genre": "Comedy",
+    "title": "My Stupid Boss 1",
+    "author": "Chaos@work",
+    "year": "2011",
+    "desc": "Kumpulan kisah nyata seorang pekerja yang harus bertahan di bawah kepemimpinan bosnya yang sangat aneh dan ajaib.",
+    "img": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1480386967i/6192611.jpg",
+    "link": "https://id.shp.ee/UhhiEyp"
+  },
+  {
+    "category": "novel",
+    "genre": "Comedy",
+    "title": "Ubur-Ubur Lembur",
+    "author": "Raditya Dika",
+    "year": "2018",
+    "desc": "Kumpulan cerita lucu tentang hal-hal yang Raditya Dika cintai, dari kehidupan sehari-hari hingga dunia komedi dan film.",
+    "img": "https://upload.wikimedia.org/wikipedia/id/8/8f/Ubur-ubur-Lembur1.jpg",
+    "link": "https://id.shp.ee/ZaQxrTh"
+  },
+  {
+    "category": "novel",
+    "genre": "Comedy",
+    "title": "Bridget Jones's Diary",
+    "author": "Helen Fielding",
+    "year": "1996",
+    "desc": "Kisah lucu Bridget Jones, seorang wanita berusia 30-an, yang mencoba memperbaiki dirinya sendiri, menemukan cinta, dan menghadapi tantangan karir.",
+    "img": "https://m.media-amazon.com/images/I/81tMODYOdCL.jpg",
+    "link": "https://id.shp.ee/ZRgrRoR"
+  },
+  {
+    "category": "novel",
+    "genre": "Comedy",
+    "title": "Where'd You Go, Bernadette",
+    "author": "Maria Semple",
+    "year": "2012",
+    "desc": "Seorang arsitek agorafobia yang jenius, Bernadette Fox, menghilang sebelum perjalanan keluarga ke Antartika, dan putrinya mencoba melacaknya.",
+    "img": "https://upload.wikimedia.org/wikipedia/en/f/f1/Cover_of_%22Where%27d_You_Go%2C_Bernadette%22.jpg",
+    "link": "https://id.shp.ee/1iJr4RC"
+  },
+  {
+    "category": "novel",
+    "genre": "Comedy",
+    "title": "Crazy Rich Asians",
+    "author": "Kevin Kwan",
+    "year": "2013",
+    "desc": "Novel satir tentang Rachel Chu, seorang profesor ekonomi dari New York, yang terkejut saat mengetahui pacarnya adalah pewaris salah satu keluarga terkaya di Asia.",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTRv4hTMLgZKFa6RgCUCOjAtLTrbaHmfQTCwTh40vhj8BWOBXeBxZTbLpXvyKqPJ-xP6ts3oDdJPLBdklupNY6BJJuMWiU0SAqX6Wg-g&s=10",
+    "link": "https://id.shp.ee/vGgt9fB"
+  },
+  {
+    "category": "comic",
+    "genre": "Action",
+    "title": "One Piece",
+    "author": "Eiichiro Oda",
+    "year": "1997",
+    "desc": "Monkey D. Luffy dan kru Bajak Laut Topi Jerami dalam petualangan epik mencari harta karun terbesar di dunia, One Piece.",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYafSl7ZuJc7yliDHWGAX575dMWAKd5z7c4Q&s",
+    "link": "https://id.shp.ee/Y7ptG27"
+  },
+  {
+    "category": "comic",
+    "genre": "Action",
+    "title": "Attack on Titan",
+    "author": "Hajime Isayama",
+    "year": "2009",
+    "desc": "Kisah Eren Yeager dan rekan-rekannya yang berperang melawan raksasa pemakan manusia (Titan) untuk menyelamatkan umat manusia.",
+    "img": "https://upload.wikimedia.org/wikipedia/id/thumb/d/d6/Shingeki_no_Kyojin_manga_volume_1.jpg/250px-Shingeki_no_Kyojin_manga_volume_1.jpg",
+    "link": "https://id.shp.ee/X9Dhn6A"
+  },
+  {
+    "category": "comic",
+    "genre": "Action",
+    "title": "Naruto",
+    "author": "Masashi Kishimoto",
+    "year": "1999",
+    "desc": "Naruto Uzumaki, seorang ninja muda yang bercita-cita menjadi Hokage, pemimpin desanya.",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJFWYLyYNokoM-2cShGRmEs8nFBuCUZiQR0g&s",
+    "link": "https://id.shp.ee/NcMG74M"
+  },
+  {
+    "category": "comic",
+    "genre": "Action",
+    "title": "One-Punch Man",
+    "author": "ONE",
+    "year": "2009",
+    "desc": "Saitama, seorang pahlawan yang menjadi sangat kuat sehingga ia dapat mengalahkan setiap musuh dengan satu pukulan, mencari tantangan yang layak.",
+    "img": "https://image.gramedia.net/rs:fit:0:0/plain/https://cdn.gramedia.com/uploads/items/9786020291079_one-punch-man-1_1.jpg",
+    "link": "https://id.shp.ee/D3wUWAr"
+  },
+  {
+    "category": "comic",
+    "genre": "Action",
+    "title": "Demon Slayer: Kimetsu No Yaiba",
+    "author": "Koyoharu Gotouge",
+    "year": "2016",
+    "desc": "Tanjiro Kamado bertekad untuk menjadi pembasmi iblis setelah keluarganya dibantai dan adik perempuannya diubah menjadi iblis.",
+    "img": "https://image.gramedia.net/rs:fit:0:0/plain/https://cdn.gramedia.com/uploads/items/9786230017193_cover_Demon_Slayer_01.jpg",
+    "link": "https://id.shp.ee/Va5DV8q"
+  },
+  {
+    "category": "comic",
+    "genre": "Action",
+    "title": "Hunter × Hunter",
+    "author": "Yoshihiro Togashi",
+    "year": "1998",
+    "desc": "Gon Freecss meninggalkan rumah untuk menjadi seorang Hunter, profesional berlisensi yang berspesialisasi dalam pengejaran fantastis.",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNyYvUAU5ms9OXtQYzyUC3O4Srl4gTlI67Jw&s",
+    "link": "https://id.shp.ee/iCJGpiJ"
+  },
+  {
+    "category": "comic",
+    "genre": "Action",
+    "title": "Death Note",
+    "author": "T. Ohba & T. Obata",
+    "year": "2003",
+    "desc": "Seorang siswa jenius menemukan buku catatan supernatural yang memungkinkan dia membunuh siapa pun hanya dengan menulis nama mereka.",
+    "img": "https://upload.wikimedia.org/wikipedia/en/thumb/6/6f/Death_Note_Vol_1.jpg/220px-Death_Note_Vol_1.jpg",
+    "link": "https://id.shp.ee/7UV8BeX"
+  },
+  {
+    "category": "comic",
+    "genre": "Action",
+    "title": "Fullmetal Alchemist",
+    "author": "Hiromu Arakawa",
+    "year": "2001",
+    "desc": "Dua bersaudara alkemis mencari Batu Bertuah setelah upaya terlarang untuk menghidupkan kembali ibu mereka gagal.",
+    "img": "https://m.media-amazon.com/images/I/51ZiqOI8-ML._SY445_SX342_FMwebp_.jpg",
+    "link": "https://id.shp.ee/3BUKLnC"
+  },
+  {
+    "category": "comic",
+    "genre": "Slice of Life",
+    "title": "Yotsuba&!",
+    "author": "Kiyohiko Azuma",
+    "year": "2003",
+    "desc": "Keseharian Yotsuba, seorang gadis kecil yang penuh rasa ingin tahu, menjelajahi dunia barunya di pinggiran kota.",
+    "img": "https://d2kchovjbwl1tk.cloudfront.net/vendor/4817/product/00z_berdikari_book_1701493760305_resized2048-jpeg.webp",
+    "link": "https://id.shp.ee/j8q3F5A"
+  },
+  {
+    "category": "comic",
+    "genre": "Slice of Life",
+    "title": "Chi's Sweet Home",
+    "author": "Kanata Konami",
+    "year": "2004",
+    "desc": "Petualangan lucu Chi, seekor anak kucing kecil yang tersesat dan diadopsi oleh sebuah keluarga di apartemen terlarang.",
+    "img": "https://m.media-amazon.com/images/I/41dtv8M7t4L._SY445_SX342_FMwebp_.jpg",
+    "link": "https://id.shp.ee/GqgdXYb"
+  },
+  {
+    "category": "comic",
+    "genre": "Slice of Life",
+    "title": "Honey and Clover",
+    "author": "Chika Umino",
+    "year": "2000",
+    "desc": "Mengikuti kehidupan lima mahasiswa seni di Tokyo, mengeksplorasi cinta, persahabatan, dan mencari tujuan hidup.",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3aEmFZZs_fT-CkNhwORQBRJ9KhkM0VCS2qX2d-cYyWFN3T8R9",
+    "link": "https://www.amazon.com/Honey-Clover-Vol-Chica-Umino/dp/1421515040"
+  },
+  {
+    "category": "comic",
+    "genre": "Slice of Life",
+    "title": "My Neighbor Totoro",
+    "author": "Hayao Miyazaki",
+    "year": "1988",
+    "desc": "Dua saudara perempuan pindah ke rumah di pedesaan dan bertemu dengan makhluk hutan yang ramah, termasuk Totoro.",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTai45Tdyzz7RD2MXsVSik_b8G7TYaW6z4Png&s",
+    "link": "https://id.shp.ee/UA5XX9v"
+  },
+  {
+    "category": "study",
+    "genre": "Mathematics",
+    "title": "Kalkulus Edisi 9",
+    "author": "Edwin J. Purcell",
+    "year": "2006",
+    "desc": "Buku teks klasik untuk pengantar kalkulus, mencakup limit, turunan, integral, dan aplikasi lainnya. Cocok untuk tingkat universitas awal atau pendalaman SMA.",
+    "img": "https://openlibrary.telkomuniversity.ac.id/uploads/book/cover/23.01.386.jpg",
+    "link": "https://id.shp.ee/Rcrn97i"
+  },
+  {
+    "category": "study",
+    "genre": "Mathematics",
+    "title": "Pengantar Dasar Matematika",
+    "author": "Sri Suryanti, M.Si, dkk",
+    "year": "2020",
+    "desc": "Buku pengantar yang fokus pada dasar-dasar matematika yang diperlukan untuk studi lebih lanjut di bidang sains dan teknik.",
+    "img": "https://kubuku.id/api/generic/showCover/16535",
+    "link": "https://id.shp.ee/Z57ELRD"
+  },
+  {
+    "category": "study",
+    "genre": "Mathematics",
+    "title": "Aljabar Linear Elementer",
+    "author": "Howard Anton",
+    "year": "2000",
+    "desc": "Buku teks standar untuk mata kuliah Aljabar Linear, mencakup sistem persamaan linear, vektor, matriks, dan determinan.",
+    "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShpPf_uSbHVHMSghvfSPzo5B41PxFx4HMEQg&s",
+    "link": "https://id.shp.ee/HmwPhW9"
+  },
+  {
+    "category": "study",
+    "genre": "Mathematics",
+    "title": "Matematika Diskret",
+    "author": "Rinaldi Munir",
+    "year": "2001",
+    "desc": "Buku ajar populer yang mencakup logika, teori himpunan, kombinatorika, dan graf. Penting untuk ilmu komputer dan teknik.",
+    "img": "https://image.gramedia.net/rs:fit:0:0/plain/https://cdn.gramedia.com/uploads/items/MAGIC_OF_BLENDER_3D_MODELING_EDISI_REVISITHE.jpg",
+    "link": "https://id.shp.ee/ZisvCTh"
+  },
+  {
+    "category": "study",
+    "genre": "Science",
+    "title": "Fisika Dasar Jilid 1",
+    "author": "Halliday, Resnick, Walker",
+    "year": "2013",
+    "desc": "Buku teks fundamental untuk fisika dasar, mencakup mekanika, termodinamika, dan gelombang.",
+    "img": "https://bukukita.com/babacms/displaybuku/33182_f.jpg",
+    "link": "https://id.shp.ee/cow3KjN"
+  },
+  {
+    "category": "study",
+    "genre": "Science",
+    "title": "The Selfish Gene",
+    "author": "Richard Dawkins",
+    "year": "1976",
+    "desc": "Buku populer yang menjelaskan teori evolusi dengan fokus pada gen sebagai unit seleksi alam. Mendalam dan provokatif.",
+    "img": "https://upload.wikimedia.org/wikipedia/id/7/7b/The_Selfish_Gene_%28Gen_Egois%29.jpg",
+    "link": "https://id.shp.ee/Dpa4TR9"
+  },
+  {
+    "category": "study",
+    "genre": "Science",
+    "title": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "year": "1988",
+    "desc": "Penjelasan populer tentang kosmologi, lubang hitam, waktu, dan alam semesta yang mudah dipahami non-spesialis.",
+    "img": "https://image.gramedia.net/rs:fit:0:0/plain/https://cdn.gramedia.com/uploads/items/9789792292121_a-brief-history-of-time_sejarah-singkat-waktu.jpg",
+    "link": "https://id.shp.ee/nTtPG8U"
+  },
+  {
+    "category": "study",
+    "genre": "Science",
+    "title": "The Fabric of the Cosmos",
+    "author": "Brian Greene",
+    "year": "2004",
+    "desc": "Eksplorasi mendalam tentang ruang, waktu, dan sifat alam semesta, termasuk teori string dan mekanika kuantum.",
+    "img": "https://m.media-amazon.com/images/I/61B96TwpSbL._SY466_.jpg",
+    "link": "https://id.shp.ee/U63Fv5i"
+  },
+  {
+    "category": "study",
+    "genre": "History",
+    "title": "Sapiens: Riwayat Singkat Umat Manusia",
+    "author": "Yuval Noah Harari",
+    "year": "2011",
+    "desc": "Menjelajahi sejarah umat manusia dari munculnya Homo sapiens di Zaman Batu hingga abad ke-21. Sangat populer dan mengubah cara pandang sejarah.",
+    "img": "https://image.gramedia.net/rs:fit:0:0/plain/https://cdn.gramedia.com/uploads/items/591701404_sapiens.jpg",
+    "link": "https://id.shp.ee/eVmKrMC"
+  },
+  {
+    "category": "study",
+    "genre": "History",
+    "title": "Sejarah Indonesia Kelas XI",
+    "author": "Kementerian Pendidikan",
+    "year": "2017",
+    "desc": "Buku teks resmi Sejarah Indonesia untuk SMA kelas 11, mencakup masa kolonial, pergerakan nasional, dan kemerdekaan.",
+    "img": "https://a.cdn-myedisi.com/book/cover/bse-a_59fc246c69fe4803231624.jpg",
+    "link": "https://id.shp.ee/1BV2ykW"
+  },
+  {
+    "category": "study",
+    "genre": "History",
+    "title": "A History of the World in 100 Objects",
+    "author": "Neil MacGregor",
+    "year": "2010",
+    "desc": "Sejarah dunia yang diceritakan melalui 100 benda peninggalan dari British Museum. Pendekatan sejarah yang unik dan menarik.",
+    "img": "https://upload.wikimedia.org/wikipedia/en/3/36/A_history_of_the_world_in_100_objects_book_cover.jpg",
+    "link": "https://www.amazon.com/History-World-100-Objects/dp/0241951771"
+  },
+  {
+    "category": "study",
+    "genre": "History",
+    "title": "The Jakarta Method",
+    "author": "Vincent Bevins",
+    "year": "2020",
+    "desc": "Mengulas sejarah pembantaian massal di Indonesia tahun 1965-1966 dan dampaknya pada kebijakan luar negeri AS di masa Perang Dingin.",
+    "img": "https://static.periplus.com/oE8CZXe7bsxPFXGrMvwSQ3QQUIo9AczGf3n.NRPbiaKy98nfqGkYlOPA80Ifl8Agw--",
+    "link": "https://id.shp.ee/gbjNT3P"
+  }
+]

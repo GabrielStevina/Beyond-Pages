@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BEYOND PAGES - Cara Menata Rak Buku</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+        background: #f5f3ef;
+        color: #2d2d2d;
+        line-height: 1.6;
+      }
+
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 60px;
+        background: rgba(255, 255, 255, 0.95);
+        backdrop-filter: blur(15px);
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        border-bottom: 1px solid rgba(230, 230, 230, 0.5);
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      }
+      .logo {
+        font-size: 24px;
+        font-weight: 800;
+        color: #e67a55;
+      }
+      nav a {
+        margin: 0 20px;
+        text-decoration: none;
+        color: #333;
+        font-weight: 600;
+        transition: 0.3s;
+        position: relative;
+      }
+      nav a:hover {
+        color: #e67a55;
+        transform: translateY(-2px);
+      }
+      nav a::after {
+        content: "";
+        position: absolute;
+        width: 0;
+        height: 2px;
+        bottom: -5px;
+        left: 0;
+        background: #e67a55;
+        transition: width 0.3s;
+      }
+      nav a:hover::after {
+        width: 100%;
+      }
+
+      .stories {
+        padding: 80px 60px;
+        display: flex;
+        justify-content: center;
+      }
+      .story-card {
+        background: #fff;
+        padding: 40px;
+        border-radius: 25px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        max-width: 900px;
+      }
+      .story-card h3 {
+        font-size: 2rem;
+        color: #e67a55;
+        margin-bottom: 15px;
+      }
+      .story-card .meta {
+        font-size: 0.9rem;
+        color: #888;
+        margin-bottom: 20px;
+      }
+      .story-card img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        border-radius: 20px;
+        margin-bottom: 25px;
+      }
+      .story-card h4 {
+        margin-top: 20px;
+        margin-bottom: 10px;
+        color: #cc5d38;
+        font-size: 1.2rem;
+      }
+      .story-card p {
+        margin-bottom: 15px;
+        color: #555;
+        font-size: 1rem;
+      }
+      ul {
+        margin-left: 20px;
+        margin-bottom: 20px;
+      }
+      li {
+        margin-bottom: 10px;
+      }
+      .story-card a {
+        color: #e67a55;
+        font-weight: bold;
+        text-decoration: none;
+      }
+      .story-card a:hover {
+        color: #cc5d38;
+      }
+
+      footer {
+        background: #2d2d2d;
+        color: #f5f5f5;
+        padding: 60px 20px 20px;
+        margin-top: 60px;
+      }
+      .footer-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        max-width: 1200px;
+        margin: auto;
+        gap: 30px;
+      }
+      .footer-about h3,
+      .footer-links h4,
+      .footer-contact h4 {
+        color: #e67a55;
+        margin-bottom: 10px;
+      }
+      .footer-links ul {
+        list-style: none;
+      }
+      .footer-links ul li {
+        margin: 8px 0;
+      }
+      .footer-links ul li a {
+        color: #f5f5f5;
+        text-decoration: none;
+      }
+      .footer-links ul li a:hover {
+        color: #e67a55;
+      }
+      .footer-contact p {
+        margin: 6px 0;
+      }
+      .social-icons a {
+        margin-right: 10px;
+        font-size: 20px;
+        text-decoration: none;
+      }
+      .footer-bottom {
+        text-align: center;
+        margin-top: 30px;
+        font-size: 14px;
+        border-top: 1px solid rgba(245, 245, 245, 0.2);
+        padding-top: 15px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <div class="logo"><strong>BEYOND PAGES</strong></div>
+      <nav>
+        <a href="index.html">BERANDA</a>
+        <a href="recommendation.html">REKOMENDASI</a>
+        <a href="articles.html">ARTIKEL</a>
+      </nav>
+    </header>
+
+    <section class="stories">
+      <div class="story-card">
+        <h3>
+          🎨 Cara Menata Rak Buku: Ubah Koleksimu Menjadi Pajangan Estetis
+        </h3>
+        <p class="meta">
+          Dipublikasikan pada 19 November 2025 oleh Admin Beyond Pages |
+          Kategori: Panduan
+        </p>
+
+        <img
+          src="https://i.pinimg.com/1200x/f0/c3/63/f0c3636dc87b7c93ae221d7d069658d6.jpg"
+          alt="Rak Buku yang Ditata dengan Estetik"
+        />
+
+        <p>
+          <strong>Lebih dari Sekadar Tempat Menyimpan Buku</strong>
+        </p>
+        <p>
+          Rak bukumu bukan sekadar tempat menaruh koleksi bacaan. Rak tersebut
+          mencerminkan kepribadian, gaya visual, dan atmosfer ruangan yang ingin
+          kamu bangun. Dengan penataan yang tepat, rak buku bisa menjadi titik
+          fokus yang menarik di rumahmu.
+        </p>
+
+        <h4>I. Kuasai Teknik Dasar Penataan Buku</h4>
+        <p>
+          Sebelum menambahkan dekorasi, tata dulu bukumu dengan rapi. Ini adalah
+          fondasi visual dari rak yang estetik.
+        </p>
+
+        <h4>1. Variasikan Gaya Menyusun Buku</h4>
+        <ul>
+          <li>
+            <strong>Vertikal (Berdiri):</strong> Cara klasik yang rapi dan
+            efisien. Gunakan cara ini untuk mayoritas buku di setiap tingkat
+            rak.
+          </li>
+          <li>
+            <strong>Horizontal (Ditumpuk):</strong> Menambah tekstur visual dan
+            dapat memecah barisan buku vertikal yang monoton. Tumpukan buku
+            horizontal idealnya terdiri dari 3 hingga 5 buku dan bisa digunakan
+            sebagai penyangga dekorasi kecil di atasnya.
+          </li>
+        </ul>
+
+        <h4>2. Gunakan Sistem Pengelompokan</h4>
+        <p>
+          Pengelompokan membantu mata menemukan pola dan menjaga tampilan tetap
+          terorganisir.
+        </p>
+        <ul>
+          <li>
+            <strong>Berdasarkan Warna (Color-Coding):</strong> Cocok untuk
+            tampilan estetik dan ceria. Susun buku berdasarkan gradasi warna
+            (misalnya, pelangi) dari terang ke gelap atau dari satu warna ke
+            warna lainnya.
+          </li>
+          <li>
+            <strong>Berdasarkan Ukuran:</strong> Agar tampak lebih simetris.
+            Susun buku tebal/tinggi di satu sisi dan buku tipis/pendek di sisi
+            lain, atau gunakan buku terberat sebagai penahan.
+          </li>
+          <li>
+            <strong>Berdasarkan Subjek/Genre:</strong> Untuk fungsi praktis.
+            Kelompokkan buku fiksi, non-fiksi, komik, atau pelajaran di rak yang
+            berbeda.
+          </li>
+        </ul>
+
+        <h4>3. Manfaatkan Ruang Kosong (Negative Space)</h4>
+        <p>
+          Ruang yang tidak terisi memberikan napas visual dan mencegah rak
+          terlihat sesak atau berantakan. Jangan penuhi setiap tingkat rak
+          hingga penuh. Sisakan sekitar 1/4 ruang pada setiap tingkat untuk
+          menyeimbangkan antara koleksi buku dan elemen dekorasi.
+        </p>
+
+        <h4>II. Menambahkan Sentuhan Dekoratif</h4>
+        <p>
+          Elemen non-buku adalah kunci untuk menciptakan depth dan karakter pada
+          rak bukumu.
+        </p>
+
+        <h4>1. Gunakan Bookends yang Unik</h4>
+        <p>
+          Bookends (penahan buku) tidak hanya berfungsi menahan buku agar tidak
+          jatuh, tetapi juga bertindak sebagai patung kecil yang menambah
+          kepribadian. Pilih bookends dengan bahan atau bentuk yang unik
+          (misalnya, patung geometris, batu alam, atau keramik).
+        </p>
+
+        <h4>2. Tambahkan Elemen Kehidupan dan Seni</h4>
+        <ul>
+          <li>
+            <strong>Tanaman Hias:</strong> Gunakan tanaman palsu atau tanaman
+            hidup yang minim perawatan (seperti sukulen). Warna hijau memberikan
+            kontras yang menyegarkan.
+          </li>
+          <li>
+            <strong>Karya Seni Mini:</strong> Bingkai kecil, cetakan, atau foto
+            dapat ditempatkan di belakang buku yang ditumpuk horizontal untuk
+            menghadirkan latar belakang yang menarik.
+          </li>
+          <li>
+            <strong>Lilin atau Diffuser:</strong> Selain aroma, elemen ini
+            menambahkan tekstur dan kesan hangat.
+          </li>
+        </ul>
+
+        <h4>III. Keseimbangan dan Estetika</h4>
+        <p>
+          Setelah menempatkan semua elemen, langkah terakhir adalah memastikan
+          rak tersebut tampak seimbang secara keseluruhan.
+        </p>
+
+        <h4>1. Terapkan Aturan Ganjil (Rule of Odds)</h4>
+        <p>
+          Dalam penataan dekorasi, benda-benda yang diletakkan dalam jumlah
+          ganjil (3 atau 5) cenderung lebih menarik secara visual daripada
+          jumlah genap. Misalnya, letakkan 3 benda dekorasi kecil di satu rak.
+        </p>
+
+        <h4>2. Ciptakan Segitiga Visual (Visual Triangle)</h4>
+        <p>
+          Saat menata, usahakan agar matamu bergerak dalam bentuk segitiga. Ini
+          dicapai dengan menempatkan tiga benda dekorasi yang tingginya berbeda
+          dan saling berdekatan. Pola ini menciptakan aliran yang harmonis dan
+          tidak terputus.
+        </p>
+
+        <h4>3. Penempatan Jarak Pandang</h4>
+        <p>
+          Letakkan buku-buku yang paling estetik, dekorasi terindah, dan foto
+          personal di rak yang sejajar dengan pandangan mata (biasanya di tengah
+          rak), karena ini adalah area yang paling sering dilihat.
+        </p>
+
+        <p>
+          Dengan menerapkan tips di atas, rak bukumu tidak hanya berfungsi
+          sebagai penyimpanan, tetapi juga sebagai instalasi seni yang
+          mencerminkan gaya hidup dan kecintaanmu pada literasi. Selamat menata!
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <div class="footer-container">
+        <div class="footer-about">
+          <h3>Beyond Pages</h3>
+          <p>
+            Temukan dan jelajahi dunia buku dengan rekomendasi pilihan kami.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Tautan Cepat</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="recommendation.html">Rekomendasi</a></li>
+            <li><a href="articles.html">Artikel</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Hubungi Kami</h4>
+          <p>Email: support@Beyondpages.com</p>
+          <p>Telepon: +62 812-6343-6229</p>
+          <div class="social-icons">
+            <a href="#">📘</a>
+            <a href="#">📸</a>
+            <a href="#">🐦</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Beyond Pages. Semua hak dilindungi.</p>
+      </div>
+    </footer>
+  </body>
+</html>
